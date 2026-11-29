@@ -1,0 +1,7 @@
+{
+  "name": "context-paper-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {"build": "node build.mjs", "check": "hyperframes check", "preview": "hyperframes preview"},
+  "devDependencies": {"hyperframes":"0.8.41","playwright":"1.64.0"}
+}

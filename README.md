@@ -1,8 +1,8 @@
 # 创意视频与制作流程
 
-28 部当前主题最终版，原片共 3.55 GB。每部作品的制作记录与 Release 中的 MP4 一一对应。
+41 部主题最终版。每部作品的制作记录与 Release 中的 MP4 一一对应。另附《AI 上下文科普》纸偶历史版。
 
-[查看通用制作流程](./%E5%88%B6%E4%BD%9C%E6%B5%81%E7%A8%8B.md) · [全部原片 Release](https://github.com/Jay168-ney/video-production-archive/releases/tag/videos-2026-11-29)
+[查看通用制作流程](./%E5%88%B6%E4%BD%9C%E6%B5%81%E7%A8%8B.md) · [创意视频原片 Release](https://github.com/Jay168-ney/video-production-archive/releases/tag/videos-2026-11-29)
 
 通过「下载 MP4」获取对应成片。制作记录中列有版本、规格、步骤与可追溯资料。
 
@@ -63,3 +63,23 @@
 | [模型预热](./%E4%BD%9C%E5%93%81/26-gpt-sol-teaser/README.md) | 32.6 秒 · 1920 × 1080 / 60 fps | [下载 MP4](https://github.com/Jay168-ney/video-production-archive/releases/download/videos-2026-11-29/26-gpt-sol-teaser.mp4) | GPT-6.2 Sol 概念预热、卡片和代码动效 |
 | [GTA6概念广告](./%E4%BD%9C%E5%93%81/27-gta6-concept/README.md) | 32.0 秒 · 1920 × 1080 / 30 fps | [下载 MP4](https://github.com/Jay168-ney/video-production-archive/releases/download/videos-2026-11-29/27-gta6-concept.mp4) | 原创分镜图、新闻版式与电台声场 |
 | [iPhone 18 概念广告](./%E4%BD%9C%E5%93%81/28-iphone-18-concept/README.md) | 25.0 秒 · 1920 × 1080 / 30 fps | [下载 MP4](https://github.com/Jay168-ney/video-production-archive/releases/download/videos-2026-11-29/28-iphone-18-concept.mp4) | 原画参考、三维材质、光带和片尾标志 |
+
+## AI 科普、模型测评与讲解
+
+[本批 MP4 Release](https://github.com/Jay168-ney/video-production-archive/releases/tag/ai-knowledge-2026-11-29)
+
+| 作品 | 时长 / 规格 | 原片 | 制作重点 |
+| --- | --- | --- | --- |
+| [AI 上下文科普](./作品/29-ai-context/README.md) | 53.0 秒 · 1920 × 1080 / 30 fps | [下载 MP4](https://github.com/Jay168-ney/video-production-archive/releases/download/ai-knowledge-2026-11-29/29-ai-context.mp4) | 像素 RPG 关卡、逐字对白和上下文容量反馈 |
+| [什么是 AI](./作品/30-what-is-ai/README.md) | 133.6 秒 · 1920 × 1080 / 30 fps | [下载 MP4](https://github.com/Jay168-ney/video-production-archive/releases/download/ai-knowledge-2026-11-29/30-what-is-ai.mp4) | 渐变交互版，桌面照片贯穿识别、生成与操作 |
+| [AI 幻觉科普](./作品/31-ai-hallucination/README.md) | 94.7 秒 · 1080 × 1920 / 30 fps | [下载 MP4](https://github.com/Jay168-ney/video-production-archive/releases/download/ai-knowledge-2026-11-29/31-ai-hallucination.mp4) | 三维交互演示、上下文与出处核查 |
+| [AI 智能体科普](./作品/32-ai-agent/README.md) | 172.3 秒 · 1920 × 1080 / 30 fps | [下载 MP4](https://github.com/Jay168-ney/video-production-archive/releases/download/ai-knowledge-2026-11-29/32-ai-agent.mp4) | 读书会任务展示工具调用和反馈修正 |
+| [Token 科普](./作品/33-token/README.md) | 175.9 秒 · 1920 × 1080 / 30 fps | [下载 MP4](https://github.com/Jay168-ney/video-production-archive/releases/download/ai-knowledge-2026-11-29/33-token.mp4) | 输入文本、分词样例与交互演示 |
+| [名言出处科普](./作品/34-quote-check/README.md) | 102.4 秒 · 1920 × 1080 / 30 fps | [下载 MP4](https://github.com/Jay168-ney/video-production-archive/releases/download/ai-knowledge-2026-11-29/34-quote-check.mp4) | 五种画风展示具体的出处核对方法 |
+| [普通人的一生](./作品/35-ordinary-life/README.md) | 90.9 秒 · 1920 × 1080 / 30 fps | [下载 MP4](https://github.com/Jay168-ney/video-production-archive/releases/download/ai-knowledge-2026-11-29/35-ordinary-life.mp4) | 从出生到退休，用年龄和日常事件串场 |
+| [大模型数据对比](./作品/36-model-comparison/README.md) | 145.5 秒 · 1920 × 1080 / 30 fps | [下载 MP4](https://github.com/Jay168-ney/video-production-archive/releases/download/ai-knowledge-2026-11-29/36-model-comparison.mp4) | 统一口径呈现能力、成本与速度 |
+| [GPT 6.1 Terra 测评](./作品/37-gpt-61-terra/README.md) | 389.5 秒 · 1920 × 1080 / 30 fps | [下载 MP4](https://github.com/Jay168-ney/video-production-archive/releases/download/ai-knowledge-2026-11-29/37-gpt-61-terra.mp4) | 六维官方口径、API 价格和实测回放 |
+| [DeepSeek V4.1 Flash 1017 测评](./作品/38-deepseek-v41-flash/README.md) | 294.4 秒 · 1920 × 1080 / 30 fps | [下载 MP4](https://github.com/Jay168-ney/video-production-archive/releases/download/ai-knowledge-2026-11-29/38-deepseek-v41-flash.mp4) | 保留实测镜头，更换 Serena 旁白并重排时序 |
+| [Gemini 4 Argon 测评](./作品/39-gemini-4-argon/README.md) | 209.6 秒 · 1920 × 1080 / 30 fps | [下载 MP4](https://github.com/Jay168-ney/video-production-archive/releases/download/ai-knowledge-2026-11-29/39-gemini-4-argon.mp4) | 七模型彩色卡片开场和六维对比 |
+| [Claude Fable 5.2 测评](./作品/40-claude-fable-52/README.md) | 342.3 秒 · 1920 × 1080 / 30 fps | [下载 MP4](https://github.com/Jay168-ney/video-production-archive/releases/download/ai-knowledge-2026-11-29/40-claude-fable-52.mp4) | 原始百分比雷达图、演示片段和章节进度 |
+| [Claude Opus Next 双视频演示](./作品/41-opus-next-two-demos/README.md) | 114.4 秒 · 1920 × 1080 / 60 fps | [下载 MP4](https://github.com/Jay168-ney/video-production-archive/releases/download/ai-knowledge-2026-11-29/41-opus-next-two-demos.mp4) | 两段外部测试画面的整理版 |

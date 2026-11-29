@@ -1,0 +1,8 @@
+{
+  "audit": "PASS",
+  "seconds": 51.4,
+  "fps": 30,
+  "scenes": 6,
+  "sentence_cues": 12,
+  "scope": "WAV samples, cue text, timing and scene boundaries; content and final render require inspection"
+}

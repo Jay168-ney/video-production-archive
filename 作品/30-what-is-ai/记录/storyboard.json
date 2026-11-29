@@ -1,0 +1,11 @@
+[
+ {"id":"hero","type":"hero","label":"AI，其实就在身边","action":"从生活里找找AI","lines":[{"role":"narrator","text":"一堆照片里，手机能帮你找出猫。你说一句要求，它还能帮你写一段文案。"},{"role":"narrator","text":"这些功能背后，都可能用到AI。那AI到底是什么？"}]},
+ {"id":"everyday","type":"everyday","label":"什么是人工智能","action":"找出猫照片","lines":[{"role":"narrator","text":"AI，就是人工智能。简单说，就是让计算机做一些原本需要人来识别、判断和创作的事。"},{"role":"narrator","text":"它不一定长得像机器人。你每天用的软件里，也可能已经有它。"}]},
+ {"id":"bento","type":"bento","label":"识别、预测与生成","action":"看看AI能做什么","lines":[{"role":"narrator","text":"比如，认出照片里有什么，这是识别。"},{"role":"narrator","text":"根据已有信息，估计接下来会怎样，这是预测。"},{"role":"narrator","text":"按你的要求写文字、画图片，这是生成。能创作这类新内容的，叫生成式AI。"}]},
+ {"id":"learn","type":"learn","label":"机器学习：从数据里学规律","action":"开始学习规律","lines":[{"role":"narrator","text":"现在很多AI，会用机器学习。意思是：给它数据，让它从里面学规律。"},{"role":"narrator","text":"当然，AI也可以使用人写的规则。这里，我们先看一种常见的学习方法。"}]},
+ {"id":"train","type":"train","label":"训练：猜答案，再调整","action":"开始一轮训练","lines":[{"role":"narrator","text":"想让它分清猫和狗，就给它很多已经标好答案的图片。"},{"role":"narrator","text":"它先猜，再和正确答案比较。猜错了，就调整内部的参数，也就是影响判断的那些数字。"},{"role":"narrator","text":"反复训练后，得到一个模型。你可以把模型理解成学过这些例子、能处理新输入的程序。"}]},
+ {"id":"infer","type":"infer","label":"推理：用训练好的模型","action":"送入一张新照片","lines":[{"role":"narrator","text":"接着，给模型一张没见过的照片。它用训练时学到的规律，判断这张图更像猫还是狗。"},{"role":"narrator","text":"用训练好的模型处理新输入，这一步叫推理。画面里的机器，只是帮助理解的比喻。"}]},
+ {"id":"generate","type":"generate","label":"语言模型与上下文","action":"生成一份文案","lines":[{"role":"narrator","text":"聊天助手用到的语言模型，也是AI的一种。它能根据上下文，生成后面的文字。"},{"role":"narrator","text":"上下文，就是你的问题、前面的聊天和这次提供的资料。要求说得清楚，通常更容易得到有用的结果。"}]},
+ {"id":"limits","type":"limits","label":"会做很多事，也可能出错","action":"展开检查结果","lines":[{"role":"narrator","text":"不过，AI也会出错。图太模糊，它可能认错；回答很流畅，里面的事实也可能不对。"},{"role":"narrator","text":"而且，不同模型擅长的事不一样。会写文章，不等于什么问题都能答对。"}]},
+ {"id":"closing","type":"closing","label":"先做一件小事，再检查结果","action":"收好这三步","lines":[{"role":"narrator","text":"所以，先告诉AI你要做什么，给够必要的信息，再检查结果。"},{"role":"narrator","text":"可以先从整理几张照片，或者改一段文案开始。"}]}
+]

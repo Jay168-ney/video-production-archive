@@ -1,0 +1,481 @@
+[
+  {
+    "id": "intro",
+    "kind": "intro",
+    "section": "本期模型",
+    "title": "GPT-6.1 Terra",
+    "lines": [
+      "Hello，大家好！今天看GPT-6.1 Terra。"
+    ],
+    "spokenLines": [
+      "Hello，大家好！今天看 gee pee tee six point one terra 。"
+    ]
+  },
+  {
+    "id": "folder-bench",
+    "kind": "folder",
+    "groupId": "bench",
+    "title": "跑分与定位",
+    "section": "跑分与定位",
+    "lines": [
+      "先看跑分与定位，看看它和旗舰模型的差距。"
+    ],
+    "spokenLines": [
+      "先看跑分与定位，看看它和旗舰模型的差距。"
+    ]
+  },
+  {
+    "id": "radar",
+    "kind": "radar",
+    "section": "六维公开数据",
+    "title": "终端接近Sol，代码仓库还有差距",
+    "sub": "Artificial Analysis · 同机构六项百分制 · Max推理档位 · 非本片统一重测",
+    "lines": [
+      "先看六项公开跑分。上下文，就是你问的问题和前面的聊天。Terra的长上下文83%，视觉推理85%，都接近Sol。",
+      "但代码仓库只有36%，Sol是49%，差13个百分点。任务难度不同，这张图只比较各项表现。"
+    ],
+    "spokenLines": [
+      "先看六项公开跑分。上下文，就是你问的问题和前面的聊天。Terra的长上下文83%，视觉推理85%，都接近Sol。",
+      "但代码仓库只有36%，Sol是49%，差13个百分点。任务难度不同，这张图只比较各项表现。"
+    ]
+  },
+  {
+    "id": "aa",
+    "kind": "aa",
+    "section": "当前旗舰共同基准",
+    "title": "综合指数48分，仍低于当前主力旗舰",
+    "sub": "Artificial Analysis Intelligence Index v4.3.2 · 不同任务的强弱分开看",
+    "lines": [
+      "综合指数方面，Terra是48分，Sol是52分，Kimi是55分。它的终端任务接近Sol，但完整代码仓库任务差距明显。"
+    ],
+    "spokenLines": [
+      "综合指数方面，Terra是48分，Sol是52分，Kimi是55分。它的终端任务接近Sol，但完整代码仓库任务差距明显。"
+    ]
+  },
+  {
+    "id": "folder-capability",
+    "kind": "folder",
+    "groupId": "capability",
+    "title": "能力实测",
+    "section": "能力实测",
+    "lines": [
+      "接下来，直接看它做出的网页和三维模型。"
+    ],
+    "spokenLines": [
+      "接下来，直接看它做出的网页和三维模型。"
+    ]
+  },
+  {
+    "id": "helicopter",
+    "kind": "footage",
+    "section": "能力实测 · 01",
+    "title": "直升机网页：交互齐了，造型仍简化",
+    "taskLabel": "三维模型、分解、飞行与部件检查",
+    "sub": "X · @LuminaBench · 2026.10.27 · 原作者作品对比",
+    "sourceLabel": "X · @LuminaBench · 2026.10.27",
+    "sourceIds": [
+      "2114843622877315125"
+    ],
+    "src": "assets/footage/helicopter.mp4",
+    "clipSeconds": 37.566667,
+    "width": 2926,
+    "height": 1584,
+    "portrait": false,
+    "beforeLineCount": 0,
+    "clipLineCount": 4,
+    "desiredClipStarts": [
+      0.4,
+      7,
+      15,
+      28
+    ],
+    "quoteLabel": "作者观点（意译）",
+    "quote": "作者认为速度很快，但不满意最终效果。",
+    "pros": [
+      "展示页和交互框架完整",
+      "分解、飞行、着陆、部件检查均有展示"
+    ],
+    "cons": [
+      "机身由简化几何形体构成",
+      "舱体与连接结构细节较少"
+    ],
+    "issueTitle": "这次可见的差距",
+    "context": false,
+    "lines": [
+      "先看直升机网页，模型、标题和模式切换都齐了，底下还能选择不同视图。",
+      "点开分解模式，机身、旋翼和起落架就分开，这是它主动做出的展示功能。",
+      "切到飞行演示，直升机能离地、转向，再落回地面，地上也有相应的阴影。",
+      "最后还能检查部件信息。不过机身由简化几何形体构成，舱体细节比较少。",
+      "Terra把展示和交互的基本框架做齐了；这段能看到的是造型简化，没有明确的功能报错。"
+    ],
+    "spokenLines": [
+      "先看直升机网页，模型、标题和模式切换都齐了，底下还能选择不同视图。",
+      "点开分解模式，机身、旋翼和起落架就分开，这是它主动做出的展示功能。",
+      "切到飞行演示，直升机能离地、转向，再落回地面，地上也有相应的阴影。",
+      "最后还能检查部件信息。不过机身由简化几何形体构成，舱体细节比较少。",
+      "Terra把展示和交互的基本框架做齐了；这段能看到的是造型简化，没有明确的功能报错。"
+    ]
+  },
+  {
+    "id": "crossbow",
+    "kind": "footage",
+    "section": "能力实测 · 02",
+    "title": "照图做科幻弩：低成本出形，还原仍有差距",
+    "taskLabel": "左上Terra / 右上Sol / 左下Astra / 右下参考图",
+    "sub": "X · @misat0x · 2026.10.27 · 原作者作品对比",
+    "sourceLabel": "X · @misat0x · 2026.10.27",
+    "sourceIds": [
+      "2114810112283906379"
+    ],
+    "src": "assets/footage/crossbow.mp4",
+    "clipSeconds": 25.0,
+    "width": 1920,
+    "height": 1680,
+    "portrait": true,
+    "beforeLineCount": 0,
+    "clipLineCount": 3,
+    "desiredClipStarts": [
+      0.3,
+      8,
+      17
+    ],
+    "quoteLabel": "作者观点（意译）",
+    "quote": "约二角美元得到这样的建模结果，仍然不错。",
+    "pros": [
+      "主体结构完整，可多角度查看",
+      "作者单题记录：$0.24 / 3分12秒"
+    ],
+    "cons": [
+      "弓臂轮廓与参考图有差距",
+      "曲面与镂空细节较简化"
+    ],
+    "issueTitle": "这次可见的差距",
+    "context": false,
+    "lines": [
+      "左上是Terra，右下是参考图。弩身、枪托和弓臂都做出来了。",
+      "转到侧面，Terra的弓臂更方，曲线和镂空结构更简单，轮廓还原还有差距。",
+      "作者这次记录Terra花了二十四美分，明显低于另两款模型的单题费用。",
+      "这次Terra的形状还原更粗，但出形成本低。精细建模仍要留出继续修改的空间。"
+    ],
+    "spokenLines": [
+      "左上是Terra，右下是参考图。弩身、枪托和弓臂都做出来了。",
+      "转到侧面，Terra的弓臂更方，曲线和镂空结构更简单，轮廓还原还有差距。",
+      "作者这次记录Terra花了二十四美分，明显低于另两款模型的单题费用。",
+      "这次Terra的形状还原更粗，但出形成本低。精细建模仍要留出继续修改的空间。"
+    ]
+  },
+  {
+    "id": "folder-compare",
+    "kind": "folder",
+    "groupId": "compare",
+    "title": "同题对比",
+    "section": "同题对比",
+    "lines": [
+      "再看同一道题，它和其他模型做出的效果有什么不同。"
+    ],
+    "spokenLines": [
+      "再看同一道题，它和其他模型做出的效果有什么不同。"
+    ]
+  },
+  {
+    "id": "pagoda",
+    "kind": "footage",
+    "section": "同题对比 · 03",
+    "title": "宝塔场景：主体完成，环境层次没有追上Opus",
+    "taskLabel": "左Terra / 右Claude Opus 5.5",
+    "sub": "X · @Mr_Salio · 2026.10.27 · 原作者作品对比",
+    "sourceLabel": "X · @Mr_Salio · 2026.10.27",
+    "sourceIds": [
+      "2114805369167843330"
+    ],
+    "src": "assets/footage/pagoda.mp4",
+    "clipSeconds": 32.466667,
+    "width": 1920,
+    "height": 1080,
+    "portrait": false,
+    "beforeLineCount": 1,
+    "clipLineCount": 4,
+    "desiredClipStarts": [
+      0.4,
+      8.5,
+      17,
+      24.5
+    ],
+    "quoteLabel": "作者观点（意译）",
+    "quote": "作者对这次质量失望，认为速度是其突出点。",
+    "pros": [
+      "宝塔、底座和樱花场景已完成",
+      "可改变观察视角"
+    ],
+    "cons": [
+      "相对Opus，材质与环境层次更少",
+      "浅色主体与背景分离度偏弱"
+    ],
+    "issueTitle": "这次可见的差距",
+    "context": false,
+    "lines": [
+      "体素，就是用一个个小方块搭出三维场景。",
+      "左边是Terra，右边是Opus。Terra搭出了宝塔、底座和樱花树，也能旋转查看。",
+      "但看右边，红绿塔身、岛屿和水面更有层次，还能切换昼夜光照。",
+      "到了俯视角度，Opus的树木、岸线和水面仍很丰富，Terra整体偏素。",
+      "所以这一次，Terra完成了场景主体，但材质和环境细节没有追上Opus。",
+      "这次Opus的光照和环境细节更丰富；Terra能搭出主体，完成度还有差距。"
+    ],
+    "spokenLines": [
+      "体素，就是用一个个小方块搭出三维场景。",
+      "左边是Terra，右边是Opus。Terra搭出了宝塔、底座和樱花树，也能旋转查看。",
+      "但看右边，红绿塔身、岛屿和水面更有层次，还能切换昼夜光照。",
+      "到了俯视角度，Opus的树木、岸线和水面仍很丰富，Terra整体偏素。",
+      "所以这一次，Terra完成了场景主体，但材质和环境细节没有追上Opus。",
+      "这次Opus的光照和环境细节更丰富；Terra能搭出主体，完成度还有差距。"
+    ]
+  },
+  {
+    "id": "bicycle",
+    "kind": "footage",
+    "section": "同题对比 · 04",
+    "title": "新旧Terra与Sol：同题骑车动画",
+    "taskLabel": "上GPT-6.1 Terra / 中GPT-6.1 Sol / 下GPT-5.6 Terra",
+    "sub": "X · @AI_Screening · 2026.10.27 · 原作者作品对比",
+    "sourceLabel": "X · @AI_Screening · 2026.10.27",
+    "sourceIds": [
+      "2114808995324346542"
+    ],
+    "src": "assets/footage/bicycle.mp4",
+    "clipSeconds": 12.747755,
+    "width": 2160,
+    "height": 3034,
+    "portrait": true,
+    "beforeLineCount": 1,
+    "clipLineCount": 2,
+    "desiredClipStarts": [
+      0.3,
+      6.5
+    ],
+    "quoteLabel": "作者观点（意译）",
+    "quote": "作者认为新Terra相对上一代有明显提升。",
+    "pros": [
+      "人物、车架与背景动画完整",
+      "近景细节较容易辨认"
+    ],
+    "cons": [
+      "三者构图与配色不同，难以仅凭风格排胜负",
+      "单次骑车动画不代表所有任务"
+    ],
+    "issueTitle": "这次对比该怎么读",
+    "context": true,
+    "lines": [
+      "这次把新Terra、Sol和上一代Terra放在一起，看同一道骑车动画题。",
+      "最上面是新Terra，人物和车架都能看清。",
+      "中间和下面的两款，也做出了连续骑行。",
+      "作者认为新款提升明显。这段画面主要体现了构图和细节的差别，三者都完成了骑行动画。"
+    ],
+    "spokenLines": [
+      "这次把新Terra、Sol和上一代Terra放在一起，看同一道骑车动画题。",
+      "最上面是新Terra，人物和车架都能看清。",
+      "中间和下面的两款，也做出了连续骑行。",
+      "作者认为新款提升明显。这段画面主要体现了构图和细节的差别，三者都完成了骑行动画。"
+    ]
+  },
+  {
+    "id": "city",
+    "kind": "footage",
+    "section": "同题对比 · 05",
+    "title": "像素城市：Terra更简洁，Kimi细节更丰富",
+    "taskLabel": "上Kimi K3.1 Pro / 下GPT-6.1 Terra · 原片10fps",
+    "sub": "X · @notjazii · 2026.10.27 · 原作者作品对比",
+    "sourceLabel": "X · @notjazii · 2026.10.27",
+    "sourceIds": [
+      "2114820308477907373"
+    ],
+    "src": "assets/footage/city.mp4",
+    "clipSeconds": 8.0,
+    "width": 960,
+    "height": 1188,
+    "portrait": true,
+    "beforeLineCount": 1,
+    "clipLineCount": 1,
+    "desiredClipStarts": [
+      0.2
+    ],
+    "quoteLabel": "作者单题记录",
+    "quote": "Terra：2分钟 / $0.20；Kimi：10分钟 / $1.50。",
+    "pros": [
+      "临河街区清楚，风格统一",
+      "作者记录本次耗时与费用更低"
+    ],
+    "cons": [
+      "相对Kimi，建筑变化和空间层次更少"
+    ],
+    "issueTitle": "这次可见的差距",
+    "context": false,
+    "lines": [
+      "接着看像素城市。作者把两边都开到可用的最高推理档位，上面是Kimi，下面是Terra。",
+      "上面Kimi的高楼、绿植和风机更多，下面Terra更像整齐的临河街区。",
+      "作者记录Terra两分钟、二角美元，Kimi十分钟、一点五美元。这是本次任务的速度、成本和细节取舍。"
+    ],
+    "spokenLines": [
+      "接着看像素城市。作者把两边都开到可用的最高推理档位，上面是Kimi，下面是Terra。",
+      "上面Kimi的高楼、绿植和风机更多，下面Terra更像整齐的临河街区。",
+      "作者记录Terra两分钟、二角美元，Kimi十分钟、一点五美元。这是本次任务的速度、成本和细节取舍。"
+    ]
+  },
+  {
+    "id": "parkour",
+    "kind": "footage",
+    "section": "同题对比 · 06",
+    "title": "三维跑酷：都能玩，Sonnet的内容更丰富",
+    "taskLabel": "左GPT-6.1 Terra / 右Claude Sonnet 5.5",
+    "sub": "X · @notjazii · 2026.10.27 · 原作者作品对比",
+    "sourceLabel": "X · @notjazii · 2026.10.27",
+    "sourceIds": [
+      "2114837324521783564"
+    ],
+    "src": "assets/footage/parkour.mp4",
+    "clipSeconds": 34.154667,
+    "width": 2520,
+    "height": 1080,
+    "portrait": false,
+    "beforeLineCount": 0,
+    "clipLineCount": 4,
+    "desiredClipStarts": [
+      0.4,
+      8.5,
+      17.5,
+      25.5
+    ],
+    "quoteLabel": "作者单题记录",
+    "quote": "Terra：10分钟 / $1；Sonnet：90分钟 / $18。",
+    "pros": [
+      "角色、障碍和结算界面已实现",
+      "作者单题记录：10分钟 / $1"
+    ],
+    "cons": [
+      "相对Sonnet，场景和关卡装饰更少"
+    ],
+    "issueTitle": "这次可见的差距",
+    "context": false,
+    "lines": [
+      "两边都能控制角色，在三维平台上移动和跳跃，Terra也做出了结算画面。",
+      "右边Sonnet的开始菜单、检查点和场景装饰更多，关卡样式也更丰富。",
+      "继续往后看，Terra仍在同类彩色平台上推进，这次内容丰富度确实低一些。",
+      "作者这次记下，Terra用十分钟花一美元，Sonnet用一个半小时花十八美元。",
+      "Terra已经做出可玩的雏形；Sonnet这次更丰富，但作者记录的耗时和费用也更高。"
+    ],
+    "spokenLines": [
+      "两边都能控制角色，在三维平台上移动和跳跃，Terra也做出了结算画面。",
+      "右边Sonnet的开始菜单、检查点和场景装饰更多，关卡样式也更丰富。",
+      "继续往后看，Terra仍在同类彩色平台上推进，这次内容丰富度确实低一些。",
+      "作者这次记下，Terra用十分钟花一美元，Sonnet用一个半小时花十八美元。",
+      "Terra已经做出可玩的雏形；Sonnet这次更丰富，但作者记录的耗时和费用也更高。"
+    ]
+  },
+  {
+    "id": "skeleton",
+    "kind": "footage",
+    "section": "同题对比 · 07",
+    "title": "万圣节骷髅：机械动画有亮点，四家各有强项",
+    "taskLabel": "左上Terra / 右上Argon / 左下Kimi / 右下Haiku",
+    "sub": "X · @noclipepe · 2026.10.27 · 原作者作品对比",
+    "sourceLabel": "X · @noclipepe · 2026.10.27",
+    "sourceIds": [
+      "2114842225389502951"
+    ],
+    "src": "assets/footage/skeleton.mp4",
+    "clipSeconds": 35.59619,
+    "width": 1200,
+    "height": 1200,
+    "portrait": true,
+    "beforeLineCount": 1,
+    "clipLineCount": 4,
+    "desiredClipStarts": [
+      0.4,
+      8.5,
+      18,
+      27.3
+    ],
+    "quoteLabel": "原作者单项评价（意译）",
+    "quote": "机械动画：Terra；X光：Kimi；写实：Gemini。",
+    "pros": [
+      "抬手动作与机械结构清楚",
+      "原作者：机械动画最佳"
+    ],
+    "cons": [
+      "作者总分：Terra 7.5 / Gemini、Kimi各8",
+      "这是作品主观评分，不是标准化跑分"
+    ],
+    "issueTitle": "这次可见的差距",
+    "context": false,
+    "lines": [
+      "X光模式，在这里就是把外壳变透明，露出里面的机械。",
+      "左上是Terra，四边同题：做出万圣节骷髅，再用X光展示内部机械。",
+      "Terra的抬手和机械结构很清楚，Kimi的内部骨架也能看见，风格并不相同。",
+      "作者选Terra为机械动画最佳，选Kimi为X光最佳，选Gemini为最写实。",
+      "最后是作者评分。Terra得了七点五分，Gemini和Kimi都是八分，Haiku只拿到六分。",
+      "这次Terra的机械动作有亮点，但作者总分仍低于Gemini和Kimi。这是作品评价，不能当标准化跑分。"
+    ],
+    "spokenLines": [
+      "X光模式，在这里就是把外壳变透明，露出里面的机械。",
+      "左上是Terra，四边同题：做出万圣节骷髅，再用X光展示内部机械。",
+      "Terra的抬手和机械结构很清楚，Kimi的内部骨架也能看见，风格并不相同。",
+      "作者选Terra为机械动画最佳，选Kimi为X光最佳，选Gemini为最写实。",
+      "最后是作者评分。terra 得了七点五分，gemini 和 kimi 都是八分，haiku 只拿到六分。",
+      "这次Terra的机械动作有亮点，但作者总分仍低于Gemini和Kimi。这是作品评价，不能当标准化跑分。"
+    ]
+  },
+  {
+    "id": "folder-value",
+    "kind": "folder",
+    "groupId": "value",
+    "title": "价格与评价",
+    "section": "价格与评价",
+    "lines": [
+      "最后，把API价格和这次的实际表现放在一起看。"
+    ],
+    "spokenLines": [
+      "最后，把API价格和这次的实际表现放在一起看。"
+    ]
+  },
+  {
+    "id": "price",
+    "kind": "price",
+    "section": "API价格",
+    "title": "标准API单价：Sol的一半，Opus的四分之一",
+    "sub": "美元 / 百万文本Token · 2026.10.27 · 官方直连、未缓存、Standard模式",
+    "lines": [
+      "API，就是程序调用模型的接口。Token，就是模型计费使用的文本单位。每百万Token，Terra输入一美元，输出五美元。",
+      "这是Sol的一半、Opus的四分之一。实际总费用，还要看它思考、调用工具和重试用了多少。"
+    ],
+    "spokenLines": [
+      "API，就是程序调用模型的接口。Token，就是模型计费使用的文本单位。每百万Token，Terra输入一美元，输出五美元。",
+      "这是Sol的一半、Opus的四分之一。实际总费用，还要看它思考、调用工具和重试用了多少。"
+    ]
+  },
+  {
+    "id": "conclusion",
+    "kind": "conclusion",
+    "section": "相对优缺点与定位",
+    "title": "便宜做出雏形有优势，精细成品要看差距",
+    "sub": "结合公开任务分数与本期7个原作者样本",
+    "lines": [
+      "这期看下来，Terra能做出网页交互、建模和小游戏的基本框架，价格也低。但精细还原和场景丰富度，多次落后于对手。",
+      "要先拿到一版原型，可以考虑Terra。追求完整项目和精细成品，就把Sol、Kimi或Opus一起比较，算清修改后的总费用。"
+    ],
+    "spokenLines": [
+      "这期看下来，Terra能做出网页交互、建模和小游戏的基本框架，价格也低。但精细还原和场景丰富度，多次落后于对手。",
+      "要先拿到一版原型，可以考虑Terra。追求完整项目和精细成品，就把Sol、Kimi或Opus一起比较，算清修改后的总费用。"
+    ]
+  },
+  {
+    "id": "signal",
+    "kind": "signal",
+    "section": "片尾",
+    "title": "GPT-6.1 Terra",
+    "lines": [
+      "GPT-6.1 Terra。"
+    ],
+    "spokenLines": [
+      "gee pee tee six point one terra 。"
+    ]
+  }
+]

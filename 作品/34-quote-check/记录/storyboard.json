@@ -1,0 +1,9 @@
+[
+ {"id":"drama","type":"drama","label":"编辑部 · 一条待发布的名言","action":"问问 AI","lines":[{"role":"lin","text":"海报快做好了。这句话，到底出自哪本书？"},{"role":"ai","text":"当然知道，出自星光笔记，第三十七页。"},{"role":"qiao","text":"先别发。它说得这么肯定，原文你看了吗？"},{"role":"narrator","text":"这是一段虚构情景。真正要问的是：答案很像真的，出处就一定是真的吗？"}]},
+ {"id":"collage","type":"collage","label":"杂志拼贴 · 包装会增加可信感","action":"排成一张海报","lines":[{"role":"narrator","text":"书名、页码，再配上漂亮排版，一条回答很容易显得有根有据。"},{"role":"narrator","text":"但这些信息，也可能只是一起被编出来的。"}]},
+ {"id":"particles","type":"particles","label":"粒子汇聚 · 语言模型如何组织回答","action":"汇聚成一句话","lines":[{"role":"narrator","text":"语言模型，是能理解和生成语言的一类人工智能。"},{"role":"narrator","text":"它根据上下文，生成后面的文字。上下文，就是你的问题、前面的聊天和这次给的资料。"},{"role":"narrator","text":"文字能接得顺，不代表出处已经查过。"}]},
+ {"id":"factory","type":"factory","label":"透明机械流水线 · 生成和查证是两件事","action":"启动生成流水线","lines":[{"role":"narrator","text":"把这个过程想成一条透明流水线：整理信息、组织表达，再输出回答。"},{"role":"narrator","text":"这只是简化比喻，模型内部并没有这些机器。"},{"role":"narrator","text":"关键是，生成了完整句子，不等于找到了支持它的原文。"}]},
+ {"id":"layers","type":"layers","label":"真假双层 · 说法下面有没有证据","action":"揭开回答表层","lines":[{"role":"narrator","text":"现在，把这张海报揭开。上面这一层，是它说了什么。"},{"role":"narrator","text":"下面这一层，是你能不能找到证据。书名、作者、页码，都要能对上。"},{"role":"narrator","text":"如果没有对应原文，就先标成未核实，别当成已经确认的出处。"}]},
+ {"id":"return","type":"return","label":"回到编辑部 · 先查证再引用","action":"先查原文","lines":[{"role":"lin","text":"那我先不写作者名字。找到原文，再决定怎么发。"},{"role":"qiao","text":"对。还可以直接告诉它：不能确认就说不知道，给我能打开的原文。"},{"role":"narrator","text":"资料不够时先留空，比把一个猜测排成正式结论更稳妥。"}]},
+ {"id":"closing","type":"closing","label":"留给观众的一个动作","action":"打开核验清单","lines":[{"role":"narrator","text":"未核实，不代表一定是假；语气肯定，也不能证明它是真的。"},{"role":"narrator","text":"点开原文，核对原话，再写出处。"}]}
+]

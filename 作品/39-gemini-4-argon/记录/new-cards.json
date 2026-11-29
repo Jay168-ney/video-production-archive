@@ -1,0 +1,29 @@
+{
+  "mode": "built-in image_gen",
+  "cards": [
+    {
+      "key": "grok",
+      "name": "Grok 4.7",
+      "prompt": "Create a finished premium colorful portrait AI model identity card, matching a glossy collectible model card in a circular carousel intro. Vertical 4:5 composition. Vivid saturated full color, cinematic glass and metallic highlights, dark richly colored background, crisp polished editorial design. The MODEL LOGO and EXACT MODEL NAME are the main subjects and must both be large, recognizable and exceptionally readable at small size. Put a small provider/brand name near top, a large clean model brand icon centered above the name, the full model name on 2 balanced lines below the icon. Do not invent a human, robot or face. No grayscale card, no generic colorful orb replacing a recognizable brand icon, no watermarks, no benchmark scores. Brand: Grok / xAI. Exact large text 'Grok 4.7', with small top text 'GROK'. Use the recognizable Grok circular slash/orbit icon: a clean white near-circular ring bisected by a diagonal rising slash, rendered as a distinct flat logo on a glowing translucent medallion. Rich violet-magenta and electric cyan studio lighting, deep indigo background with colorful spectral glass edges. Make the entire card colorful, including its backdrop.",
+      "generatedFile": "C:\\Users\\you\\.codex\\generated_images\\01a13a08-dea7-7f11-8085-1166a6174dc2\\exec-5413eeae-d3ff-495a-a56d-ebfe396012fd.png"
+    },
+    {
+      "key": "deepseek",
+      "name": "DeepSeek V4 Pro",
+      "prompt": "Create a finished premium colorful portrait AI model identity card, matching a glossy collectible model card in a circular carousel intro. Vertical 4:5 composition. Vivid saturated full color, cinematic glass and metallic highlights, dark richly colored background, crisp polished editorial design. The MODEL LOGO and EXACT MODEL NAME are the main subjects and must both be large, recognizable and exceptionally readable at small size. Put a small provider/brand name near top, a large clean model brand icon centered above the name, the full model name on 2 balanced lines below the icon. Do not invent a human, robot or face. No grayscale card, no generic colorful orb replacing a recognizable brand icon, no watermarks, no benchmark scores. Brand: DeepSeek. Exact large text 'DeepSeek' on one line and 'V4 Pro' on the second line, small top text 'DEEPSEEK'. Use the recognizable DeepSeek friendly blue whale silhouette logo, with its whale body, eye and raised forked tail, clearly visible on a luminous pale-blue circular medallion. Rich sapphire blue and turquoise glass, deep ocean-blue background, aqua and warm golden rim lighting. The whale logo must look like the DeepSeek whale, not a dolphin, generic globe or robot.",
+      "generatedFile": "C:\\Users\\you\\.codex\\generated_images\\01a13a08-dea7-7f11-8085-1166a6174dc2\\exec-84c70291-487c-4203-a222-f19bd2a9e326.png"
+    },
+    {
+      "key": "qwen",
+      "name": "Qwen3.5 Plus",
+      "prompt": "Create a finished premium colorful portrait AI model identity card, matching a glossy collectible model card in a circular carousel intro. Vertical 4:5 composition. Vivid saturated full color, cinematic glass and metallic highlights, dark richly colored background, crisp polished editorial design. The MODEL LOGO and EXACT MODEL NAME are the main subjects and must both be large, recognizable and exceptionally readable at small size. Put a small provider/brand name near top, a large clean model brand icon centered above the name, the full model name on 2 balanced lines below the icon. Do not invent a human, robot or face. No grayscale card, no generic colorful orb replacing a recognizable brand icon, no watermarks, no benchmark scores. Brand: Alibaba Qwen. Exact large text 'Qwen3.5' on one line and 'Plus' on the second, small top text 'QWEN'. Use the recognizable Qwen geometric purple three-part interlocking loop/star mark, clean simple brand-like flat silhouette on a luminous pale-lavender circular medallion. Rich violet and fuchsia glass, deep purple background with bright lilac and rose-gold studio highlights. Avoid any invented letter logo that replaces the Qwen symbol.",
+      "generatedFile": "C:\\Users\\you\\.codex\\generated_images\\01a13a08-dea7-7f11-8085-1166a6174dc2\\exec-a2a3aae4-734c-4cff-aef5-4ac174e49dfa.png"
+    },
+    {
+      "key": "mistral",
+      "name": "Mistral Large 4",
+      "prompt": "Create a finished premium colorful portrait AI model identity card, matching a glossy collectible model card in a circular carousel intro. Vertical 4:5 composition. Vivid saturated full color, cinematic glass and metallic highlights, dark richly colored background, crisp polished editorial design. The MODEL LOGO and EXACT MODEL NAME are the main subjects and must both be large, recognizable and exceptionally readable at small size. Put a small provider/brand name near top, a large clean model brand icon centered above the name, the full model name on 2 balanced lines below the icon. Do not invent a human, robot or face. No grayscale card, no generic colorful orb replacing a recognizable brand icon, no watermarks, no benchmark scores. Brand: Mistral AI. Exact large text 'Mistral' on one line and 'Large 4' on the second, small top text 'MISTRAL AI'. Use the unmistakable Mistral pixel-block letter M mascot logo, square pixel grid with orange, red and golden-yellow horizontal color steps, a crisp readable pixel M on a luminous warm cream medallion. Add a small clear label 'PREVIEW' directly beneath the large model name. Rich golden amber glass, deep plum background, orange and golden-yellow cinematic light. Do not use an ordinary serif M or mountain instead of the pixel M.",
+      "generatedFile": "C:\\Users\\you\\.codex\\generated_images\\01a13a08-dea7-7f11-8085-1166a6174dc2\\exec-542c991f-4f8b-47b2-b024-43faaeebacf0.png"
+    }
+  ]
+}
